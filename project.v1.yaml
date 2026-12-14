@@ -29,7 +29,7 @@ non_goals:
 dependencies:
 - 'on': libre-ai/project-governance
   why: Fleet doctrine and reusable workflow templates.
-  pinned: github:libre-ai/project-governance#fb4a20fa7b0cd0eef76b59c55e22d6e73817bcd7
+  pinned: github:libre-ai/project-governance#9e4057134888ab08408b68e9f4efa887c6589ce9
 - 'on': '@earendil-works/pi-coding-agent'
   why: Host extension integration.
   pinned: 1.6.0
